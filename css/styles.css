@@ -1,0 +1,95 @@
+
+
+body{
+    font-family: "Bebas Neue", sans-serif;
+
+
+}
+
+.container{
+    h1{
+         font-size:60px;
+      font-family: "Poppins", sans-serif;
+      text-align:left;
+      color:rgba(35, 68, 255, 0.70)
+
+    }
+
+    h2{
+        font-size:50px;
+        color:rgb(1, 1, 181);
+        font-family: "Poppins", sans-serif;
+
+    }
+
+    #paragrafo-1{
+            font-size:40px;
+    font-weight:300;
+    font-family: "Bebas Neue", sans-serif;
+    color:rgba(0, 0, 180, 0.868)
+
+    }
+
+    #paragrafo-2{
+          color:rgba(0, 123, 255, 0.633);
+     font-family: "Bebas Neue", sans-serif;
+     font-size:32px;
+     font-weight:700;
+
+    }
+
+    .container-link{
+          text-decoration:none;
+          font-size:30px;
+    color:rgba(0, 11, 228, 0.633);
+    letter-spacing: 1px;
+    font-weight: 900;
+      font-family: "Lilita One", sans-serif;
+      transition:0.75s;
+
+      &:hover{
+        font-size:40px;
+        color:rgb(0, 12, 178);
+        text-decoration:underline;
+      }
+
+
+      
+
+    }
+
+   
+
+}
+
+ul{
+     font-family: "Bebas Neue", sans-serif;
+
+    list-style:circle;
+    font-size:25px;
+
+    .link-jta{
+        color:rgba(0, 4, 218, 0.707);
+        text-decoration:none;
+        transition:0.75s;
+        &:hover{
+            font-size:35px;
+            color:rgb(166, 2, 255);
+            text-decoration:underline;
+        }
+    }
+}
+
+
+
+.galeria img{
+    width:30%;
+
+    border-radius:17px;
+    apect-ratio:16\9;
+    box-shadow: 3px 3px 20px blue;
+
+    &:hover{
+
+    }
+}
